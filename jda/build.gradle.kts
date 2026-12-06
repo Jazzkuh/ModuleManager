@@ -12,7 +12,7 @@ dependencies {
     api(project(":common"))
     api("net.dv8tion:JDA:6.7.0")
 
-    compileOnly("com.github.Jazzkuh.CommandLibrary:jda:26.2-local")
+    compileOnly("com.github.Jazzkuh.CommandLibrary:jda:15fd18a0e7")
 
     compileOnly("org.projectlombok:lombok:1.18.48")
     annotationProcessor("org.projectlombok:lombok:1.18.48")

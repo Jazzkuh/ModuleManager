@@ -12,7 +12,7 @@ dependencies {
     api(project(":common"))
 
     compileOnly("org.spigotmc:spigot-api:26.2-R0.1-SNAPSHOT")
-    compileOnly("com.github.Jazzkuh.CommandLibrary:spigot:26.2-local")
+    compileOnly("com.github.Jazzkuh.CommandLibrary:spigot:15fd18a0e7")
 
     compileOnly("org.projectlombok:lombok:1.18.48")
     annotationProcessor("org.projectlombok:lombok:1.18.48")

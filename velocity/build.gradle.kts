@@ -12,7 +12,7 @@ dependencies {
     api(project(":common"))
 
     compileOnly("com.velocitypowered:velocity-api:4.3.1")
-    compileOnly("com.github.Jazzkuh.CommandLibrary:velocity:26.2-local")
+    compileOnly("com.github.Jazzkuh.CommandLibrary:velocity:15fd18a0e7")
 
     compileOnly("org.projectlombok:lombok:1.18.48")
     annotationProcessor("org.projectlombok:lombok:1.18.48")

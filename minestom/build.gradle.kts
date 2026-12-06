@@ -12,7 +12,7 @@ dependencies {
     api(project(":common"))
 
     compileOnly("net.minestom:minestom:2026.12.05a-26.2")
-    compileOnly("com.github.Jazzkuh.CommandLibrary:minestom:26.2-local")
+    compileOnly("com.github.Jazzkuh.CommandLibrary:minestom:15fd18a0e7")
 
     compileOnly("org.projectlombok:lombok:1.18.48")
     annotationProcessor("org.projectlombok:lombok:1.18.48")
